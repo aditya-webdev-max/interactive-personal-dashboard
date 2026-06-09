@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Aditya Interactive Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- LOADER -->
+
+  <div id="loader">
+
+    <div class="spinner"></div>
+
+  </div>
+
+  <!-- PARTICLES -->
+
+  <div id="particles-js"></div>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <header>
+
+      <h1>⚡ Cyber Dashboard</h1>
+
+      <button id="themeBtn">
+
+        🌙 Theme
+
+      </button>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="card hero">
+
+      <h2 id="typingText"></h2>
+
+      <p>
+
+        Frontend Developer | Cyber Enthusiast
+
+      </p>
+
+    </section>
+
+    <!-- CLOCK -->
+
+    <section class="card">
+
+      <h3>⏰ Live Clock</h3>
+
+      <div id="clock"></div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section class="card">
+
+      <h3>🚀 Skills</h3>
+
+      <div class="skill">
+
+        <p>HTML</p>
+
+        <div class="progress">
+
+          <div class="progress-bar html">
+
+            95%
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="skill">
+
+        <p>CSS</p>
+
+        <div class="progress">
+
+          <div class="progress-bar css">
+
+            90%
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="skill">
+
+        <p>JavaScript</p>
+
+        <div class="progress">
+
+          <div class="progress-bar js">
+
+            85%
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TODO -->
+
+    <section class="card">
+
+      <h3>📝 Smart Todo</h3>
+
+      <div class="todo-box">
+
+        <input type="text"
+        id="todoInput"
+        placeholder="Enter Task">
+
+        <button id="addTodo">
+
+          Add
+
+        </button>
+
+      </div>
+
+      <ul id="todoList"></ul>
+
+    </section>
+
+    <!-- QUOTES -->
+
+    <section class="card">
+
+      <h3>💡 Motivation</h3>
+
+      <p id="quote">
+
+        Success starts with consistency.
+
+      </p>
+
+      <button id="quoteBtn">
+
+        New Quote
+
+      </button>
+
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="card">
+
+      <h3>🖼 Dynamic Gallery</h3>
+
+      <img id="mainImage"
+      src="images/img1.jpg">
+
+      <div class="gallery">
+
+        <img class="active"
+        src="images/img2.jpg">
+
+        <img src="images/img3.jpg">
+
+        <img src="images/img4.png">
+
+        
+      </div>
+
+    </section>
+
+    <!-- TERMINAL -->
+
+    <section class="card terminal">
+
+      <h3>💻 Terminal</h3>
+
+      <div id="terminalText"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+      <p>
+
+        Made by Aditya Yadav ⚡ 2026
+
+      </p>
+
+    </footer>
+
+  </div>
+
+  <!-- PARTICLES -->
+
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
