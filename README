@@ -1,0 +1,78 @@
+# Interactive Personal Dashboard 🚀
+
+A modern and interactive frontend dashboard built using HTML, CSS, and JavaScript.
+
+This project was developed as a frontend internship project featuring modern UI/UX design, animations, responsive layout, and interactive frontend components.
+
+---
+
+# ✨ Features
+
+* 🌌 Animated Particle Background
+* 🕒 Live Digital Clock
+* 🌗 Theme Toggle (Dark/Light)
+* 📝 Smart Todo App with LocalStorage
+* 💡 Dynamic Motivation Quotes
+* 🖼 Interactive Auto-Sliding Gallery
+* 💻 Terminal Animation Effect
+* 🚀 Animated Skill Progress Bars
+* 📱 Fully Responsive Design
+* ⚡ Glassmorphism UI
+* 🔥 Smooth Hover Animations
+
+---
+
+# 🛠 Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript
+
+---
+
+# 📂 Folder Structure
+
+interactive-personal-dashboard/
+
+│── index.html
+│── style.css
+│── script.js
+│── README.md
+
+│── images/
+│ ├── img1.jpg
+│ ├── img2.jpg
+│ ├── img3.jpg
+│ └── img4.jpg
+
+---
+
+# 🚀 Live Demo
+
+https://interactive-personal-dashboard.vercel.app/
+
+---
+
+# 👨‍💻 Developer
+
+eveloped by Aditya Yadav as a Frontend Internship Project at DECODELABS ⚡
+
+---
+
+# 👨‍💻 Internship Information
+
+This project was developed by Aditya Yadav during the DECODELABS Frontend Development Internship Program.
+
+
+# 📌 Future Improvements
+
+* API Integration
+* React.js Version
+* Advanced Animations
+* More Dashboard Widgets
+* Weather Integration
+
+---
+
+# ⭐ GitHub
+https://github.com/aditya-webdev-max
